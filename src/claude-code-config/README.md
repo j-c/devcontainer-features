@@ -103,3 +103,8 @@ The same on Windows (Docker Desktop with WSL2), macOS and Linux hosts, because n
 - **Non-root container user.** If the container user isn't root (for example Compose `user:`), the entrypoint can't repair ownership of an existing root-owned volume. It logs a warning.
 - **Missing `jq`.** Without `jq`, an existing `.claude.json` that lacks `hasCompletedOnboarding` isn't modified.
 - **One login per volume.** Each project volume holds its own login. Deleting the volume (`docker volume rm <folder>-claude-code-config`) logs you out of that project's containers.
+
+
+---
+
+_Note: This file was auto-generated from the [devcontainer-feature.json](https://github.com/j-c/devcontainer-features/blob/main/src/claude-code-config/devcontainer-feature.json).  Add additional notes to a `NOTES.md`._
